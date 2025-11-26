@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+
+    <style>
+        body{
+            margin: 0;
+            color: white;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 
+                'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            background: url("netflix-background.png") no-repeat center center fixed;
+            background-size: cover;
+        }
+        .header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+        }
+        .logo{
+            width: 100px;
+            height: 80px;
+            cursor: pointer;
+            object-fit: contain;
+        }
+
+        .sign-in{
+            color: white;
+            font-size: 18px;
+            text-decoration: none;
+        }
+
+        .sign-in:hover{
+            color: cyan;
+        }
+
+        .hero{
+            text-align: center;
+            padding: 60px 5% 40px;
+        }
+
+        .hero h1{
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 15px;
+        }
+
+        .sub-title{
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+
+        .url{
+            margin-bottom: 20px;
+        }
+
+        .email-row{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .mail{
+            width: min(400px, 100%);
+            height: 40px;
+            padding: 0 10px;
+            border: none;
+            outline: none;
+        }
+
+        button{
+            border: none;
+            cursor: pointer;
+            color: white;
+            background-color: rgba(200, 4, 4, 0.9);
+            height: 40px;
+            padding: 0 20px;
+            font-weight: bold;
+        }
+
+        button:hover{
+            opacity: 0.9;
+        }
+
+        .footer-links{
+            margin-top: auto;
+            text-align: center;
+            padding: 30px 5%;
+            font-size: 14px;
+        }
+
+        .footer-links a{
+            text-decoration: none;
+            color: white;
+            margin: 0 12px;
+        }
+
+        .footer-links a:hover{
+            color: cyan;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <div class="header">
+            <img class="logo" src="netflix-logo.png" alt="Netflix Logo">
+            <a class="sign-in" href="#">Sign-in</a>
+        </div>
+
+        <main class="hero">
+            <h1>UnLimited movies,TV shows,<br>and more.</h1>
+            <p class="sub-title">Watch anywhere.Cancel anytime.</p>
+            <p class="url">Ready to watch?Enter your email to create or restart your membership.</p>
+
+            <form class="email-row">
+                <input class="mail" type="email" placeholder="Email address">
+                <button type="submit">Get Started &gt;</button>
+            </form>
+        </main>
+
+        <footer class="footer-links">
+            <a href="#">FAQ</a>
+            <a href="#">Help Center</a>
+            <a href="#">Account</a>
+            <a href="#">Media Center</a>
+        </footer>
+    </div>
+</body>
+</html>
